@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Secure Identity Verification</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <h1>Secure AI Identity Verification</h1>
+
+        <div id="verification-step">
+            <div class="camera-feed">
+                <video id="video-feed" width="640" height="480" autoplay playsinline></video>
+                <canvas id="canvas" width="640" height="480" style="display: none;"></canvas>
+            </div>
+            
+            <div class="form-controls">
+                <label for="id-type">Select ID Type:</label>
+                <select id="id-type">
+                    <option value="aadhaar">Aadhaar Card</option>
+                    <option value="dl">Driving License</option>
+                    <option value="other">Other Gov ID</option>
+                </select>
+
+                <label for="id-number">Enter ID Number:</label>
+                <input type="text" id="id-number" placeholder="e.g., 123456789012">
+                
+                <button id="verify-button">Verify Identity</button>
+            </div>
+        </div>
+
+        <div id="confirmation-dialog" class="dialog" style="display: none;">
+            <p id="confirmation-message"></p>
+            <button id="confirm-yes">Yes, Display Details</button>
+            <button id="confirm-no">No, Cancel</button>
+        </div>
+
+        <div id="secure-session-view" style="display: none;">
+            <h2>Verified Details</h2>
+            <div id="user-details-content">
+                </div>
+            <div class="session-timer">
+                <p>Session automatically logs out in: <span id="countdown-timer">60</span>s</p>
+                <p id="timer-warning" class="warning" style="display: none;">Logging out in 10 seconds...</p>
+            </div>
+            <button id="logout-button">Close / Logout</button>
+        </div>
+
+        <div id="notification-area" class="notification"></div>
+    </div>
+
+    <script src="{{ url_for('static', filename='js/script.js') }}"></script>
+</body>
+</html>

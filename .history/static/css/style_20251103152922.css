@@ -1,0 +1,135 @@
+/* static/css/style.css */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f2f5;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.container {
+    background-color: #ffffff;
+    padding: 25px;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 700px;
+    text-align: center;
+}
+
+h1, h2 {
+    color: #333;
+}
+
+.camera-feed {
+    margin-bottom: 20px;
+    border: 2px solid #ddd;
+    border-radius: 8px;
+    overflow: hidden;
+    background: #000;
+}
+
+#video-feed {
+    display: block;
+    margin: 0 auto;
+}
+
+.form-controls {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.form-controls label {
+    font-weight: bold;
+    text-align: left;
+}
+
+.form-controls input, .form-controls select {
+    padding: 10px;
+    font-size: 16px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+button {
+    padding: 12px 20px;
+    font-size: 16px;
+    font-weight: bold;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+#verify-button, #confirm-yes {
+    background-color: #007bff;
+    color: white;
+}
+#verify-button:hover, #confirm-yes:hover {
+    background-color: #0056b3;
+}
+
+#logout-button, #confirm-no {
+    background-color: #dc3545;
+    color: white;
+}
+#logout-button:hover, #confirm-no:hover {
+    background-color: #a71d2a;
+}
+
+.dialog {
+    border: 1px solid #ddd;
+    padding: 20px;
+    border-radius: 8px;
+    background: #f9f9f9;
+    margin-top: 20px;
+}
+
+.dialog p {
+    font-size: 18px;
+}
+
+.dialog button {
+    margin: 0 10px;
+}
+
+#secure-session-view {
+    text-align: left;
+    border-top: 2px solid #eee;
+    margin-top: 20px;
+    padding-top: 20px;
+}
+
+#user-details-content {
+    background: #fdfdfd;
+    border: 1px dashed #ccc;
+    padding: 15px;
+    border-radius: 4px;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+.session-timer {
+    margin-top: 20px;
+    font-weight: bold;
+    color: #555;
+}
+
+.warning {
+    color: #dc3545;
+    font-weight: bold;
+}
+
+.notification {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    background-color: #ffc107;
+    color: #333;
+    padding: 15px;
+    border-radius: 5px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+    display: none;
+    z-index: 1000;
+}
